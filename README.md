@@ -11,6 +11,7 @@ Here's some info about me.
 - ~~[UPM](https://github.com/OpenspaceOS/upm) - cool package manager, and main one for OpenspaceOS. Breaking every philosophy~~
 - [psich_bot](https://github.com/KaG9S/psich_bot) - template project for telegram bot. [README](https://github.com/KaG9S/psich_bot/blob/main/README.md) for more
 - [Last floor](https://t.me/lastfloor_offical) - **future** indie game on roblox
+- [foskai_bot](https://github.com/KaG9S/foskai_bot) - Free OpenSource alternative for entertainment bots. [README](https://github.com/KaG9S/foskai_bot/blob/main/README.md) for more
 
 ## Contact
 
@@ -25,17 +26,17 @@ Here's some info about me.
 ## Communities i am related to
 
 - [OpenspaceOS project](https://github.com/OpenspaceOS)
-- [Aksol team](https://www.tiktok.com/@aksolteam)
 - [LastFloor](https://t.me/LastFloor_Official)
 
 ### Langs that i learn
 - Python/Lua
 - HTML/CSS/JS
 - C/C++ (Low)
+- Bash/Make
 
 ### My main OS
-- [Tiny10](https://archive.org/details/tiny-10-23-h2) (iMac 8.1 A1224)
-- Windows10 (Acer E5-576 and HP Probook 6360b)
+- Windows10 (Acer E5-576)
+- CachyOS (linux dist.) (HP Probook 6360b)
 - [Rasberry Pi Os](https://www.raspberrypi.com/software/operating-systems/) Lite (Linux dist.) (PaspberryPi 3B+)
 - Android ([OneUI](https://www.samsung.com/uk/one-ui/)) (Samsung Galaxy A15)
 
@@ -46,7 +47,7 @@ Contact me if you want!
 >.<
 ```
 
-Also i often put my signature, so if you'll see this, that's me:
+Also i often put my signature, so if you'll see smth this, that's me:
 ```python
 # Made
 #
