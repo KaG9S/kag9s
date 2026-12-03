@@ -1,16 +1,16 @@
 # README for KaG9S <img src="./arbuz_v_kepke.jpg" width=50>
 
-Hello! My nickname is KaG9S, but you cam call me jral, kages, george, and so on.
+Hello! My nickname is KaG9S, but you cam call me Jral, Kages, George, etc.
 Here's some info about me.
 
 ## My works (on github or not)
 
 - [nmbrz](https://github.com/KaG9S/nmbrz) - more accurate calculations for python. also breaking python limits
 - ~~[nmbrz-gui](https://github.com/KaG9S/nmbrz-gui) - calculator with nmbrz as base~~
-- ~~[OpenspaceOS](https://github.com/OpenspaceOS) - **future** OS (based on linux) for servers, codebases, and virtual machines.~~
-- ~~[UPM](https://github.com/OpenspaceOS/upm) - cool package manager, and main one for OpenspaceOS. Breaking every philosophy~~
+- [OpenspaceOS](https://github.com/OpenspaceOS) - **future** OS (based on linux) for servers, codebases, and virtual machines.
+- [UPM](https://github.com/OpenspaceOS/upm) - cool package manager, and main one for OpenspaceOS. Breaking every philosophy.
 - [psich_bot](https://github.com/KaG9S/psich_bot) - template project for telegram bot. [README](https://github.com/KaG9S/psich_bot/blob/main/README.md) for more
-- [Last floor](https://t.me/lastfloor_offical) - **future** indie game on roblox
+- [Last floor](https://t.me/lastfloor_offical) - indie game on roblox
 - [foskai_bot](https://github.com/KaG9S/foskai_bot) - Free OpenSource alternative for entertainment bots. [README](https://github.com/KaG9S/foskai_bot/blob/main/README.md) for more
 
 ## Contact
@@ -31,7 +31,7 @@ Here's some info about me.
 ### Langs that i learn
 - Python/Lua
 - HTML/CSS/JS
-- C/C++ (Low)
+- C/C++
 - Bash/Make
 
 ### My main OS
