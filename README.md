@@ -35,10 +35,10 @@ Here's some info about me.
 - Bash/Make
 
 ### My main OS
-- Windows10 (Acer E5-576)
+- NixOS (Acer E5-576)
 - CachyOS (linux dist.) (HP Probook 6360b)
-- [Rasberry Pi Os](https://www.raspberrypi.com/software/operating-systems/) Lite (Linux dist.) (PaspberryPi 3B+)
-- Android ([OneUI](https://www.samsung.com/uk/one-ui/)) (Samsung Galaxy A15)
+- Rasberry Pi Os (Linux dist.) (PaspberryPi 3B+)
+- Android (OneUI) (Samsung Galaxy A15)
 
 ---
 # end
